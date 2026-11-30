@@ -1,6 +1,6 @@
 from django.shortcuts import render
 from django.views import generic
-from .models import Book, Author, BookInstance, Genre
+from .models import Book, Author, BookInstance
 from django.contrib.auth.mixins import LoginRequiredMixin
 import datetime
 from django.contrib.auth.decorators import login_required, permission_required
